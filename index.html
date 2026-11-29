@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#191713">
   <link rel="canonical" href="https://buffetsantaclara.github.io/BuffetSantaClara/">
   <title>Buffet Santa Clara | Churrasco e buffet para eventos</title>
-  <meta name="description" content="Churrasco na brasa, entradas e acompanhamentos. Conheça o Buffet Santa Clara e peça um orçamento pelo WhatsApp para o seu evento.">
+  <meta name="description" content="Churrasco, espetinhos na brasa, entradas e acompanhamentos. Conheça o Buffet Santa Clara e peça um orçamento pelo WhatsApp para o seu evento.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Buffet Santa Clara · Brasa acesa. Mesa cheia.">
@@ -14,13 +14,13 @@
   <meta property="og:url" content="https://buffetsantaclara.github.io/BuffetSantaClara/">
   <meta property="og:image" content="https://buffetsantaclara.github.io/BuffetSantaClara/assets/compartilhar.jpg">
   <meta property="og:image:alt" content="Churrasco sendo fatiado no Buffet Santa Clara">
-  <link rel="icon" href="assets/logo.webp" type="image/webp">
+  <link rel="icon" href="assets/icone-buffet.png" type="image/png">
   <link rel="preload" as="image" href="assets/churrasco-capa.webp" fetchpriority="high">
-  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="estilo.css?v=cardapio2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
-  <script defer src="site.js"></script>
+  <script defer src="site.js?v=cardapio2"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbol-defs" aria-hidden="true">
@@ -59,7 +59,7 @@
         <div class="hero-copy">
           <p class="eyebrow hero-eyebrow"><span class="rule"></span>Buffet para eventos</p>
           <h1 id="hero-title">Brasa acesa.<br><em>Mesa cheia.</em></h1>
-          <p class="hero-desc">Churrasco na brasa, entradas e acompanhamentos. A gente cuida da mesa para você curtir a festa com seus convidados.</p>
+          <p class="hero-desc">Churrasco, espetinhos na brasa, entradas e acompanhamentos. A gente cuida da mesa para você curtir a festa com seus convidados.</p>
           <div class="hero-actions">
             <a class="btn btn-accent" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20um%20or%C3%A7amento%20para%20meu%20evento." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
             <a class="text-link" href="#cardapio">Ver cardápio</a>
@@ -80,15 +80,21 @@
         </div>
         <div class="menu-grid">
           <article class="dish">
+            <button type="button" class="dish-button" data-dish="entradas" aria-haspopup="dialog" aria-label="Ver fotos e detalhes de entradas e saladas">
+              <span class="dish-image starters"><img src="assets/entradas-ao-ar-livre.webp" alt="Mesa de entradas ao ar livre com nachos, patê e folhas frescas" width="788" height="1400" loading="lazy"></span>
+              <span class="dish-name"><span>Entradas e saladas</span><span class="round-plus"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></span></span>
+            </button>
+          </article>
+          <article class="dish">
             <button type="button" class="dish-button" data-dish="carnes" aria-haspopup="dialog" aria-label="Ver fotos e detalhes de churrasco na brasa">
               <span class="dish-image meat"><img src="assets/corte-na-grelha.webp" alt="Corte de carne recebendo sal sobre a grelha" width="810" height="938" loading="lazy"></span>
               <span class="dish-name"><span>Churrasco na brasa</span><span class="round-plus"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></span></span>
             </button>
           </article>
           <article class="dish">
-            <button type="button" class="dish-button" data-dish="entradas" aria-haspopup="dialog" aria-label="Ver fotos e detalhes de entradas e saladas">
-              <span class="dish-image starters"><img src="assets/entradas.webp" alt="Nachos com creme de abacate, saladas e pães no buffet" width="709" height="1062" loading="lazy"></span>
-              <span class="dish-name"><span>Entradas e saladas</span><span class="round-plus"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></span></span>
+            <button type="button" class="dish-button" data-dish="espetinhos" aria-haspopup="dialog" aria-label="Ver fotos e detalhes de espetinhos na brasa">
+              <span class="dish-image espetinhos"><img src="assets/espetinhos-na-grelha.webp" alt="Espetinhos dourando lado a lado na churrasqueira do buffet" width="478" height="850" loading="lazy"></span>
+              <span class="dish-name"><span>Espetinhos na brasa</span><span class="round-plus"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></span></span>
             </button>
           </article>
           <article class="dish">
@@ -119,10 +125,30 @@
       </div>
     </section>
 
+    <section class="eventos" id="videos" aria-labelledby="eventos-titulo">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow"><span class="rule"></span>Vídeos dos eventos</p><h2 id="eventos-titulo">A festa <em>de perto.</em></h2></div></div>
+        <div class="eventos-grid">
+          <button type="button" class="evento-video" data-film="equipe-e-clientes" aria-haspopup="dialog" aria-label="Assistir a O evento com nossos clientes. Duração de 1 min 30 s">
+            <span class="evento-poster"><img src="assets/equipe-e-clientes.webp" alt="" loading="lazy"><span class="play-ring"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span></span>
+            <span class="evento-caption"><strong>O evento com nossos clientes</strong><small>1 min 30 s</small></span>
+          </button>
+          <button type="button" class="evento-video" data-film="espetinhos-na-grelha" aria-haspopup="dialog" aria-label="Assistir a Espetinhos e cortes na grelha. Duração de 51 s">
+            <span class="evento-poster"><img src="assets/espetinhos-na-grelha.webp" alt="" loading="lazy"><span class="play-ring"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span></span>
+            <span class="evento-caption"><strong>Espetinhos e cortes na grelha</strong><small>51 s</small></span>
+          </button>
+          <button type="button" class="evento-video" data-film="corte-na-tabua" aria-haspopup="dialog" aria-label="Assistir a Da brasa para a tábua. Duração de 13 s">
+            <span class="evento-poster"><img src="assets/corte-na-tabua.webp" alt="" loading="lazy"><span class="play-ring"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span></span>
+            <span class="evento-caption"><strong>Da brasa para a tábua</strong><small>13 s</small></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
     <section class="catalog-section" id="catalogo" aria-labelledby="catalog-title">
       <div class="wrap"><div class="section-head"><div><p class="eyebrow"><span class="rule"></span>Catálogo de utensílios</p><h2 id="catalog-title">Para servir <em>à mesa.</em></h2></div>
       <p class="section-aside">Escolha um item para consultar a quantidade e a disponibilidade pelo WhatsApp.</p></div>
-      <div class="catalog-grid"><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20Rechaud%20inox%20retangular%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Rechaud inox retangular. R$ 75,00. Consultar pelo WhatsApp"><img src="assets/rechaud-inox.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Rechaud inox retangular</strong><span>R$ 75,00</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20Rechaud%20de%20arroz%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Rechaud de arroz. R$ 65,00. Consultar pelo WhatsApp"><img src="assets/rechaud-arroz.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Rechaud de arroz</strong><span>R$ 65,00</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20Talheres%20Laguna%20Tramontina%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Talheres Laguna Tramontina. Garfo R$ 7,90 · Faca R$ 13,90. Consultar pelo WhatsApp"><img src="assets/talheres.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Talheres Laguna Tramontina</strong><span>Garfo R$ 7,90 · Faca R$ 13,90</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20X%C3%ADcaras%20para%20caf%C3%A9%20e%20ch%C3%A1%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Xícaras para café e chá. R$ 0,80. Consultar pelo WhatsApp"><img src="assets/xicaras.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Xícaras para café e chá</strong><span>R$ 0,80</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20Prato%20de%20mesa%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Prato de mesa. R$ 0,85. Consultar pelo WhatsApp"><img src="assets/pratos.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Prato de mesa</strong><span>R$ 0,85</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20Ta%C3%A7a%20Hanovver%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Taça Hanovver. R$ 0,65. Consultar pelo WhatsApp"><img src="assets/tacas.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Taça Hanovver</strong><span>R$ 0,65</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a></div></div>
+      <div class="catalog-grid"><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20Rechaud%20inox%20retangular%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Rechaud inox retangular. R$ 75,00. Consultar pelo WhatsApp"><img src="assets/rechaud-inox.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Rechaud inox retangular</strong><span>R$ 75,00</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20Rechaud%20de%20arroz%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Rechaud de arroz. R$ 65,00. Consultar pelo WhatsApp"><img src="assets/rechaud-arroz.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Rechaud de arroz</strong><span>R$ 65,00</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20Talheres%20Laguna%20Tramontina%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Talheres Laguna Tramontina. Garfo ou faca R$ 0,50 cada · Conjunto R$ 1,00. Consultar pelo WhatsApp"><img src="assets/talheres.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Talheres Laguna Tramontina</strong><span>Garfo ou faca R$ 0,50 cada · Conjunto R$ 1,00</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20X%C3%ADcaras%20para%20caf%C3%A9%20e%20ch%C3%A1%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Xícaras para café e chá. R$ 0,80. Consultar pelo WhatsApp"><img src="assets/xicaras.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Xícaras para café e chá</strong><span>R$ 0,80</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20Prato%20de%20mesa%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Prato de mesa. R$ 0,85. Consultar pelo WhatsApp"><img src="assets/pratos.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Prato de mesa</strong><span>R$ 0,85</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a><a class="catalog-item" href="https://wa.me/5512987001582?text=Ol%C3%A1%2C%20Buffet%20Santa%20Clara%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20Ta%C3%A7a%20Hanovver%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer" aria-label="Taça Hanovver. R$ 0,65. Consultar pelo WhatsApp"><img src="assets/tacas.webp" width="76" height="76" loading="lazy" alt=""><span><strong>Taça Hanovver</strong><span>R$ 0,65</span></span><svg class="icon" aria-hidden="true"><use href="#wa"/></svg></a></div></div>
     </section>
 
     <section class="contact" id="contato" aria-labelledby="contact-title">
@@ -148,7 +174,7 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <a class="footer-brand" href="#inicio"><img src="assets/logo.webp" alt="" width="48" height="48" loading="lazy"><span>Buffet Santa Clara</span></a>
+      <a class="footer-brand" href="#inicio"><img src="assets/logo-preto-branco.webp" alt="" width="48" height="48" loading="lazy"><span>Buffet Santa Clara</span></a>
       <a href="#inicio" class="to-top">Voltar ao início</a>
     </div>
   </footer>
@@ -163,6 +189,9 @@
       <button type="button" data-clip="buffet-santa-clara" data-poster="video-poster" aria-pressed="true">O buffet em ação</button>
       <button type="button" data-clip="carne-na-brasa" data-poster="carne-na-brasa" aria-pressed="false">Carne na brasa</button>
       <button type="button" data-clip="churrasqueira-e-cortes" data-poster="churrasqueira-e-cortes" aria-pressed="false">Churrasqueira e cortes</button>
+      <button type="button" data-clip="equipe-e-clientes" data-poster="equipe-e-clientes" aria-pressed="false">O evento com nossos clientes</button>
+      <button type="button" data-clip="espetinhos-na-grelha" data-poster="espetinhos-na-grelha" aria-pressed="false">Espetinhos e cortes na grelha</button>
+      <button type="button" data-clip="corte-na-tabua" data-poster="corte-na-tabua" aria-pressed="false">Da brasa para a tábua</button>
     </div>
   </dialog>
 

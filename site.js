@@ -8,14 +8,25 @@ const dishes = {
     photos: [
       ['corte-na-grelha.webp', 'Um corte de carne na grelha recebendo sal', '50% 64%'],
       ['carnes.webp', 'Duas travessas de carnes fatiadas prontas para servir', '50% 74%'],
+      ['carnes-do-buffet.webp', 'Linguiça fatiada e frango assado nas travessas do buffet', '50% 68%'],
       ['linguica.webp', 'Linguiça em rodelas na mesa do buffet', '50% 71%']
     ]
+  },
+  espetinhos: {
+    title: 'Espetinhos na brasa',
+    description: 'Também fazemos espetinhos para eventos. Converse com a equipe para combinar as opções e a quantidade para a sua festa.',
+    interest: 'espetinhos na brasa',
+    photos: [['espetinhos-na-grelha.webp', 'Espetinhos assando na grelha durante um evento do buffet', '50% 55%']]
   },
   entradas: {
     title: 'Entradas e saladas',
     description: 'Nachos com creme de abacate, folhas frescas e pães dividem a mesa para abrir o apetite.',
     interest: 'entradas e saladas',
-    photos: [['entradas.webp', 'Travessa de nachos, creme de abacate e saladas', '50% 68%']]
+    photos: [
+      ['entradas-ao-ar-livre.webp', 'Mesa de entradas com nachos, patê e saladas', '50% 68%'],
+      ['mesa-de-entradas.webp', 'Mesa montada ao ar livre com entradas e acompanhamentos', '50% 68%'],
+      ['entradas.webp', 'Travessa de nachos, creme de abacate e saladas', '50% 68%']
+    ]
   },
   acompanhamentos: {
     title: 'Acompanhamentos',
@@ -75,9 +86,8 @@ document.querySelectorAll('dialog').forEach((dialog) => {
 document.querySelectorAll('[data-film]').forEach((button) => {
   button.addEventListener('click', () => {
     openDialog(filmDialog);
-    if (film.dataset.clip && film.dataset.clip !== 'buffet-santa-clara') {
-      selectClip(clipButtons[0]);
-    }
+    const selected = clipButtons.find((item) => item.dataset.clip === button.dataset.film) || clipButtons[0];
+    if ((film.dataset.clip || 'buffet-santa-clara') !== selected.dataset.clip) selectClip(selected);
     if (film.ended) film.currentTime = 0;
     film.play().catch(() => { /* Os controles do vídeo permitem iniciar a reprodução. */ });
   });
